@@ -18,7 +18,7 @@ ln -s "$(pwd)" ~/.config/DankMaterialShell/plugins/DankQuickSearch
 Reload after changes:
 
 ```bash
-dms ipc call plugins reload dankQuickSearch
+hype ipc call plugins reload dankQuickSearch
 ```
 
 ## Project structure
